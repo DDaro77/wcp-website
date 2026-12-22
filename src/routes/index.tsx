@@ -64,14 +64,16 @@ export const Route = createFileRoute("/")({
           image: "https://westcoastproduction.ie/og.jpg",
           address: {
             "@type": "PostalAddress",
+            streetAddress: "2 Gleann Bhreandáin",
+            postalCode: "V95 FT27",
             addressLocality: "Lisdoonvarna",
             addressRegion: "County Clare",
             addressCountry: "IE",
           },
           geo: {
             "@type": "GeoCoordinates",
-            latitude: 53.0264,
-            longitude: -9.2906,
+            latitude: 53.0298334,
+            longitude: -9.2852879,
           },
           areaServed: ["County Clare", "County Galway", "Ireland"],
           sameAs: [
