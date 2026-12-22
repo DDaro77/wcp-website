@@ -51,6 +51,49 @@ function CommandCentres() {
   );
 }
 
+function CompanyLocation() {
+  const location = "53.0264,-9.2906";
+  const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(location)}&t=k&z=14&output=embed&hl=en`;
+
+  return (
+    <section
+      id="location"
+      aria-labelledby="location-title"
+      className="scroll-mt-24 border-t border-border py-12 sm:py-16"
+    >
+      <Container>
+        <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <Kicker>Our location</Kicker>
+            <h2 id="location-title" className="mt-3 text-2xl font-medium text-fg sm:text-3xl">
+              Lisdoonvarna, County Clare
+            </h2>
+            <p className="mt-2 text-sm text-muted">Ireland · Wild Atlantic Way</p>
+          </div>
+          <a
+            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="min-h-11 inline-flex items-center gap-2 text-sm text-steel transition-colors hover:text-fg"
+          >
+            Open in Google Maps <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div className="overflow-hidden rounded-xl border border-border bg-bg-elevated">
+          <iframe
+            src={mapUrl}
+            title="Satellite map of West Coast Production in Lisdoonvarna, County Clare, Ireland"
+            className="block h-[340px] w-full border-0 sm:h-[440px]"
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        </div>
+      </Container>
+    </section>
+  );
+}
+
 export function SitePage() {
   return (
     <div className="relative min-h-svh bg-bg text-fg">
@@ -70,6 +113,7 @@ export function SitePage() {
         <GroundVsAir />
         <CommandCentres />
         <Contact />
+        <CompanyLocation />
       </main>
       <Footer />
     </div>
