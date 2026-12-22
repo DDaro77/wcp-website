@@ -52,8 +52,9 @@ function CommandCentres() {
 }
 
 function CompanyLocation() {
-  const location = "53.0264,-9.2906";
-  const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(location)}&t=k&z=14&output=embed&hl=en`;
+  const location = "West Coast Production, 2 Gleann Bhreandáin, Lisdoonvarna, V95 FT27, Ireland";
+  const placeId = "ChIJRRMBWR2pW0gRIYvf7N5DCpU";
+  const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(location)}&t=k&z=17&output=embed&hl=en`;
 
   return (
     <section
@@ -68,10 +69,10 @@ function CompanyLocation() {
             <h2 id="location-title" className="mt-3 text-2xl font-medium text-fg sm:text-3xl">
               Lisdoonvarna, County Clare
             </h2>
-            <p className="mt-2 text-sm text-muted">Ireland · Wild Atlantic Way</p>
+            <p className="mt-2 text-sm text-muted">2 Gleann Bhreandáin, V95 FT27 · Ireland</p>
           </div>
           <a
-            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`}
+            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}&query_place_id=${placeId}`}
             target="_blank"
             rel="noopener noreferrer"
             className="min-h-11 inline-flex items-center gap-2 text-sm text-steel transition-colors hover:text-fg"
